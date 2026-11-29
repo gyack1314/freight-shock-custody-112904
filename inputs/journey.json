@@ -1,0 +1,122 @@
+{
+  "shipment": "A",
+  "handoff": [
+    20,
+    21
+  ],
+  "anchors": {
+    "box": [
+      {
+        "boot": 2,
+        "local": 0,
+        "global": [
+          14,
+          16
+        ]
+      },
+      {
+        "boot": 2,
+        "local": 10,
+        "global": [
+          24,
+          26
+        ]
+      }
+    ],
+    "truck": [
+      {
+        "boot": 4,
+        "local": 0,
+        "global": [
+          0,
+          0
+        ]
+      },
+      {
+        "boot": 4,
+        "local": 30,
+        "global": [
+          30,
+          30
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "B",
+      "dev": "box",
+      "boot": 2,
+      "local": 5,
+      "peak": 9
+    },
+    {
+      "id": "T",
+      "dev": "truck",
+      "boot": 4,
+      "local": 20,
+      "peak": 9
+    },
+    {
+      "id": "T2",
+      "dev": "truck",
+      "boot": 4,
+      "local": 27,
+      "peak": 9
+    }
+  ],
+  "later": {
+    "dev": "box",
+    "boot": 2,
+    "local": 5,
+    "global": [
+      19,
+      19
+    ]
+  },
+  "requests": [
+    [
+      "offer",
+      "A",
+      "box+truck"
+    ],
+    [
+      "reserve",
+      "west",
+      "A"
+    ],
+    [
+      "reserve",
+      "east",
+      "A"
+    ],
+    [
+      "checked",
+      "west",
+      "A"
+    ],
+    [
+      "narrow",
+      "B"
+    ]
+  ],
+  "threshold": 8,
+  "truckPosition": {
+    "T": "transfer-ramp",
+    "T2": "east-road"
+  },
+  "dedupeEvidence": {
+    "B": {
+      "feature": "p9",
+      "position": "transfer-ramp"
+    },
+    "T": {
+      "feature": "p9",
+      "position": "transfer-ramp"
+    },
+    "T2": {
+      "feature": "p8",
+      "position": "east-road"
+    }
+  }
+}
