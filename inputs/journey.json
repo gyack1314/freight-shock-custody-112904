@@ -118,5 +118,10 @@
       "feature": "p8",
       "position": "east-road"
     }
+  },
+  "matchTolerance": 1,
+  "capacity": {
+    "west": 1,
+    "east": 1
   }
 }
